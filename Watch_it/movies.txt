@@ -1,0 +1,2 @@
+1,movie1,2024-12-23,2.5,horror,english,egypt,23423.0,74834.0,0.0,1,Ahmed Mohamed,[Mohamed Hamed;],[],
+2,Movie2,2004-06-09,2.5,Romance,English,Egypt,234.0,123.0,0.0,0,null,[Mohamed Hamed;],[],
